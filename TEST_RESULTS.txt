@@ -1,0 +1,61 @@
+Hearth Community 0.4 • Windows source candidate
+Linux • Python 3.12.16 • 30 December 2026
+Fictional data from releases 0.1, 0.2 and 0.3 survived transfer and restore.
+The UI controller ran with stand-in controls and a temporary loopback practice
+server. Checks included a corrected note, matching preview, saved original,
+Stop, retry, a fresh branch and a switch to Guest. Browser layout, Windows
+packaging and model performance remain unverified on this candidate.
+
+Source baseline
+5c4608d94137b6099db437e9553544a3474b72966606bfddf7294047464e47ef  Hearth-Community-0.3-Source.zip
+
+test_budget_order_and_storage (test_branch.Branches.test_budget_order_and_storage) ... ok
+test_changed_fact_during_preview_and_after_reply (test_branch.Branches.test_changed_fact_during_preview_and_after_reply) ... ok
+test_disappearing_source (test_branch.Branches.test_disappearing_source) ... ok
+test_fields_change_invalidates_ticket (test_branch.Branches.test_fields_change_invalidates_ticket) ... ok
+test_invalid_pairs (test_branch.Branches.test_invalid_pairs) ... ok
+test_model_switch_and_guest_fresh (test_branch.Branches.test_model_switch_and_guest_fresh) ... ok
+test_practice_is_an_independent_launch (test_branch.Branches.test_practice_is_an_independent_launch) ... ok
+test_rollback_parent_on_failed_child (test_branch.Branches.test_rollback_parent_on_failed_child) ... ok
+test_saved_correction_matches_wire_and_restore (test_branch.Branches.test_saved_correction_matches_wire_and_restore) ... ok
+test_stop_in_stream_retry_and_no_unconfirmed_save (test_branch.Branches.test_stop_in_stream_retry_and_no_unconfirmed_save) ... ok
+test_workspace_and_source_boundary (test_branch.Branches.test_workspace_and_source_boundary) ... ok
+test_budget_preserves_policy_and_question (test_budget.BudgetTest.test_budget_preserves_policy_and_question) ... ok
+test_limits (test_budget.BudgetTest.test_limits) ... ok
+test_no_truncated_policy (test_budget.BudgetTest.test_no_truncated_policy) ... ok
+test_ephemeral_port_and_two_protocols (test_community.Practice.test_ephemeral_port_and_two_protocols) ... ok
+test_one_in_flight (test_community.Practice.test_one_in_flight) ... ok
+test_self_check (test_community.Responses.test_self_check) ... ok
+test_stream_filters_and_usage (test_community.Responses.test_stream_filters_and_usage) ... ok
+test_stream_identity_and_end (test_community.Responses.test_stream_identity_and_end) ... ok
+test_text_contract (test_community.Responses.test_text_contract) ... ok
+test_copy_legacy_only_on_request (test_community.Workspaces.test_copy_legacy_only_on_request) ... ok
+test_full_and_trimmed (test_community.Workspaces.test_full_and_trimmed) ... ok
+test_http_stream_and_truncation (test_community.Workspaces.test_http_stream_and_truncation) ... ok
+test_other_and_guest (test_community.Workspaces.test_other_and_guest) ... ok
+test_outdated_state (test_community.Workspaces.test_outdated_state) ... ok
+test_restore_no_overwrite (test_community.Workspaces.test_restore_no_overwrite) ... ok
+test_review_and_correction (test_community.Workspaces.test_review_and_correction) ... ok
+test_saved_copies_scope (test_community.Workspaces.test_saved_copies_scope) ... ok
+test_server_disappeared (test_community.Workspaces.test_server_disappeared) ... ok
+test_source_boundaries (test_community.Workspaces.test_source_boundaries) ... ok
+test_empty_first_run (test_hearth.Isolation.test_empty_first_run) ... ok
+test_stage (test_hearth.Isolation.test_stage) ... ok
+test_bad_alias (test_hearth.Tests.test_bad_alias) ... ok
+test_boundary (test_hearth.Tests.test_boundary) ... ok
+test_launch (test_hearth.Tests.test_launch) ... ok
+test_protocol (test_hearth.Tests.test_protocol) ... ok
+test_scope (test_hearth.Tests.test_scope) ... ok
+test_storage (test_hearth.Tests.test_storage) ... ok
+test_copy_of_different_companion (test_review.History.test_copy_of_different_companion) ... ok
+test_exact_matches_only_from_kept_text (test_review.History.test_exact_matches_only_from_kept_text) ... ok
+test_reject_bad_branch (test_review.History.test_reject_bad_branch) ... ok
+test_saved_continuation (test_review.History.test_saved_continuation) ... ok
+test_warning_offline_only (test_review.History.test_warning_offline_only) ... ok
+test_file_check (test_review.PackageAndTiming.test_file_check) ... ok
+test_visible_draft_clock (test_review.PackageAndTiming.test_visible_draft_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 3.101s
+
+OK
